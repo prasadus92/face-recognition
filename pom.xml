@@ -54,7 +54,7 @@
         <jama.version>1.0.3</jama.version>
         <commons-lang3.version>3.22.0</commons-lang3.version>
         <commons-io.version>2.22.0</commons-io.version>
-        <bucket4j.version>8.22.0</bucket4j.version>
+        <bucket4j.version>8.23.0</bucket4j.version>
 
         <!-- Build plugin versions -->
         <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
